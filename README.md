@@ -92,7 +92,7 @@ python line_rag_desktop.py
 - 只有在你推播時，「問題＋回答」才會送到 LINE / Telegram
 - 程式不會把金鑰寫入任何檔案，請勿把金鑰提交到 Git
 
-## Screenshots｜功能展示
+## 功能展示
 
 ### 1. RAG 文件問答
 
@@ -122,7 +122,7 @@ python line_rag_desktop.py
 
 ![LINE Push](line_push.png)
 
-## Known Limitations｜目前限制
+## 目前限制
 
 - PDF 文字解析可能出現公式或特殊符號亂碼。
 - LLM 回答仍可能不完整或有判斷錯誤。
