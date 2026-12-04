@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# 虛擬環境
+venv/
+.venv/
+env/
+
+# 金鑰與環境變數(請勿上傳)
+.env
+.env.*
+*.key
+
+# 程式匯出的問答紀錄
+RAG問答紀錄_*.docx
+RAG問答紀錄_*.csv
+
+# 編輯器與系統檔案
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

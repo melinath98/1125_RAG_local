@@ -1,0 +1,11 @@
+customtkinter>=5.2.2
+groq
+pypdf
+python-docx
+numpy
+scikit-learn
+chromadb
+torch
+sentence-transformers
+line-bot-sdk>=3.0
+requests>=2.31
