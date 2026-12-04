@@ -92,3 +92,40 @@ python line_rag_desktop.py
 - 只有在你推播時，「問題＋回答」才會送到 LINE / Telegram
 - 程式不會把金鑰寫入任何檔案，請勿把金鑰提交到 Git
 
+## Screenshots｜功能展示
+
+### 1. RAG 文件問答
+
+使用 CustomTkinter 建立桌面介面，
+整合 PDF／DOCX 文件處理、Groq API
+與多種檢索策略。
+
+![RAG Desktop](rag_chat.png)
+
+### 2. 文件檢索與來源片段
+
+顯示 Top-K 檢索結果、文件頁碼與片段內容，
+方便確認回答所參考的文件來源。
+
+![Retrieved Context](rag_retrieval.png)
+
+### 3. Telegram 推播測試
+
+透過 Telegram Bot 接收 RAG 問答結果。
+
+![Telegram Push](telegram_push.png)
+
+### 4. LINE 推播測試
+
+透過 LINE Messaging API 推播問答結果，
+已完成基本功能測試。
+
+![LINE Push](line_push.png)
+
+## Known Limitations｜目前限制
+
+- PDF 文字解析可能出現公式或特殊符號亂碼。
+- LLM 回答仍可能不完整或有判斷錯誤。
+- 尚未建立完整的 RAG 自動化評估流程。
+- 專案定位為課堂練習與 AI 輔助開發原型。
+
